@@ -100,5 +100,7 @@ If the above went all well, you should be setup for developing
 **HoneyBadgerBFT-Python**!
 
 ## License
-This is released under the CRAPL academic license. See ./CRAPL-LICENSE.txt
-Other licenses may be issued at the authors' discretion.
+
+Kronos uses [MITNA-1.0](LICENSE) (MIT + NO ANTHROPIC, [Token-Spark](https://github.com/Token-Spark/mitna/blob/9add0fc203d2ca4a706b36efded06c577fea5f14/LICENSE) version).
+
+Third-party terms still apply to the BDT, Dumbo and HoneyBadger code and any modifications covered by the [original CRAPL terms](CRAPL-LICENSE.txt).
